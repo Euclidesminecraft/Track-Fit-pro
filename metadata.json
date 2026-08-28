@@ -1,0 +1,6 @@
+{
+  "name": "TrackFit Pro",
+  "description": "App fitness de monitoramento GPS com sistema de planos (Free, Pro, Elite), feed social, conquistas e Coach IA (Elite) integrado com Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
